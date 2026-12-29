@@ -1,0 +1,6 @@
+{
+  "name": "DraftForge",
+  "description": "Mobile 2D CAD drafting studio, DXF/SVG file viewer, CNC G-code programmer and toolpath simulator, and engineering diagram library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
